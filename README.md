@@ -1,6 +1,8 @@
 # BaiduQRlogin
 BaiduQRlogin，百度系通用扫码获取BDUSS/PTOKEN
 
+注意：每个产品的STOKEN不通用，需要使用PTOKEN获取。登录只需要BDUSS+PTOKEN
+
 仅作流程参考，学习使用。
 
 # License
